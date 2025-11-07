@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main>
+        <h1>Taskify Web Register</h1>
+        
+        <!-- IH1: Explain why & IH2: Communicate cost -->
+        <p>This tool helps you stay organized by managing daily tasks. 
+            Signing up takes less than 2 minutes.</p>
+
+        <form id="registerForm">
+            <!-- IH4: Use familiar form structure -->
+            <label for="newEmail">Email:
+                <input type="email" id="newEmail" name="email" placeholder="Enter your email" required />
+            </label>
+            <label for="newPassword">Password:
+                <input type="password" id="newPassword" name="password" placeholder="Create a password" required />
+            </label>
+
+            <!-- IH6 & IH7: Clear next action + allow mouse/keyboard -->
+            <button type="submit">Register</button>
+            <div id="registerError" class="error"></div>
+        </form>
+
+        <!-- IH3: Let users choose their path -->
+        <p>Already have an account? <a href="index.html">Login here</a></p>
+    </main>
+
+    <script src="register.js"></script>
+</body>
+</html>

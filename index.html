@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Task Manager - Login</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="main">
+        <h1>Login to Taskify</h1>
+
+        <!-- IH1: Describe Why, IH2: Communicate Cost -->
+        <p>This task manager helps you stay organized and productive. 
+           Logging in takes less than a minute.</p>
+
+        <form id="loginForm">
+            <!-- IH4: Familiar patterns and labels -->
+            <label for="email">Email:
+                <input type="email" id="email" name="email" placeholder="Enter your email" required />
+            </label>
+            <label for="password">Password:
+                <input type="password" id="password" name="password" placeholder="Enter your password" required />
+            </label>
+
+            <!-- IH6: Show what’s next, IH7: Supports keyboard/mouse -->
+            <button type="submit">Login</button>
+            <div id="loginerror" class="error"></div>
+        </form>
+
+        <!-- IH3: Let users choose (navigate between register/login) -->
+        <p>New user? <a href="register.html">Create an account</a></p>
+
+        <!-- Task section after login -->
+        <div id="taskSection" style="display: none;">
+            <h2>Add Task</h2>
+            <form id="taskForm">
+                <label for="taskName">Name:
+                    <input type="text" id="taskName" name="taskName" placeholder="Task name" required />
+                </label>
+                <label for="taskDate">Date:
+                    <input type="date" id="taskDate" name="taskDate" required />
+                </label>
+                <label for="taskTime">Time:
+                    <input type="time" id="taskTime" name="taskTime" required />
+                </label>
+                <label for="taskPriority">Priority Level:
+                    <select id="taskPriority" name="taskPriority">
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                </label>
+
+                <button type="submit">Add Task</button>
+            </form>
+
+        
+            <ul id="taskList"></ul>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
